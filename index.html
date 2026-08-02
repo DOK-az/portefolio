@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" name="viewport" content="width=device-width,initial-scale=1.0"/>
+    <title>Portfolio - Dokene TRAORE</title>
+    <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+    <header>
+        <div>
+            <div class="circle"> </div>
+            <span>
+                ~/Portfolio
+            </span>
+        </div>
+        <nav>
+            <a href="#about">$ cd <span class="links">about</span></a>
+            <a href="#skills">$ cd <span class="links">skills</span></a>
+            <a href="#projects">$ cd <span class="links">projects</span></a>  
+            <a href="#contact">$ cd <span class="links">contact</span></a>
+        </nav>
+    </header>
+    <div id="content">
+        <section id="whoamiSection" class="reveal" data-delay="0.05">
+            <div class="card reveal" data-delay="0.1">
+                <span class="path">dokene@dev</span> <span>:~$ whoami</span></br>
+                <span class="path">dokene@dev</span> <span>:~$</span> <span class="highlight">Dokene TRAORE - Ingenieur Logiciel</span></br>
+                <span class="path">dokene@dev</span> <span>:~$ show --me</span></br>
+                
+            </div>
+            <p class="description reveal" data-delay="0.18">
+                Je transforme des <span class="highlight">idées</span> en logiciels qui tiennent la route.
+            </p>
+            <p class="muted reveal" data-delay="0.24">
+                Développeur logicielle full-stack. J'écris du code lisible, je teste ce qui compte, et je livre des produits qui durent plus longtemps qu'un sprint.
+            </p>
+            <div class="buttonDiv reveal" data-delay="0.3">
+                <button> &rarr; voir mes projets</button>
+                <button> &darr; télécharger le CV</button>
+            </div>
+        </section>
+        <section id="logSection" class="reveal" data-delay="0.12">
+            <div class="muted">git log --all <span class="animeArrow">&darr;</span> </div>
+            <div class="logZone">
+                <div id="about"  class="logId">
+                    <div class="empty-circle"></div>
+                    <div><span>a3f9c2e</span> <span class="muted"> feat: add about section</span></div>
+                </div>
+                <div class="logContent reveal" data-delay="0.08">
+                    <h1>A propos</h1>
+                    <div>
+                        <div class="cd">CD</div>
+                        <div>
+                            Dokene TRAORE 
+                            <span class="muted"> -ingénieur logiciel passionné par la création de solutions innovantes et efficaces. Avec une solide expérience en développement full-stack, je m'efforce de transformer des idées en logiciels robustes et performants.
+                            </br>Mon approche se concentre sur l'écriture de code lisible, la mise en place de tests pertinents et la livraison de produits durables qui répondent aux besoins des utilisateurs.
+                            <p>En dehors du clavier : cartographie de vieux jeux vidéo, café filtre, et une collection grandissante de mécaniques de clavier.</p>
+                        </span>
+                        </div>
+                    </div>
+                </div>
+                <div id="skills" class="logId">
+                    <div class="empty-circle"></div>
+                    <div><span>9e21b4d</span> <span class="muted"> feat: index core competencies</span></div>
+                </div>
+                <div  class="logContent reveal" data-delay="0.12">
+                    <h1>Compétences</h1>
+                    <div>
+                        <div class="desc-content reveal" data-delay="0.16">
+                            <div>
+                                <div class="skill-zone">
+                                    <span class="sign">&plus;</span>
+                              JavaScript/ TypeScript 
+                                </div>
+                                <div class="skill-bar" style="--pct:92%"><span></span></div>
+                            </div>
+                            <div>92%</div>
+                        </div>
+                        <div class="desc-content reveal" data-delay="0.22">
+                            <div>
+                                <div class="skill-zone">
+                                    <span class="sign">&plus;</span>
+                                    React/ React Native
+                                </div>
+                                <div class="skill-bar" style="--pct:85%"><span></span></div>
+                            </div>
+                            <div>85%</div>
+                        </div>
+                        <div class="desc-content reveal" data-delay="0.28">
+                            <div>
+                                <div class="skill-zone">
+                                    <span class="sign">&plus;</span>
+                              Python/ Django
+                                </div>
+                                <div class="skill-bar" style="--pct:68%"><span></span></div>
+                            </div>
+                            <div>68%</div>
+                        </div>
+                        <div class="desc-content reveal" data-delay="0.34">
+                            <div>
+                                <div class="skill-zone">
+                                    <span class="sign">&plus;</span>
+                              Java/ Spring Boot 
+                                </div>
+                                <div class="skill-bar" style="--pct:90%"><span></span></div>
+                            </div>
+                            <div>90%</div>
+                        </div>
+                    </div>
+                </div>
+                <div id="projects" class="logId">
+                    <div class="empty-circle"></div>
+                    <div><span>1ca88af7</span> <span class="muted"> feat: ship recent projects</span></div>
+                </div>
+                <div class="logContent reveal" data-delay="0.16">
+                    <h1>Projets</h1>
+                    <div class="project-zone">
+                    <div class="project-card reveal" data-delay="0.2">
+                        <div class="project-title">
+                            <h2>Site Web Portfolio</h2>
+                            <p><span class="added">+203</span><span class="removed">-10</span></p>
+                        </div>
+                        <div class="project-desc">
+                            Un portfolio personnel pour présenter mes compétences, mes projets et mon parcours professionnel. Il est conçu pour être responsive et optimisé pour les moteurs de recherche.
+                        </div>
+                        <div class="project-language">
+                            <div>HTML/CSS</div>
+                            <div>JavaScript</div>
+                        </div>
+                        <div class="project-source">
+                            code source    documentation
+                        </div>
+                    </div>
+                    <div class="project-card reveal" data-delay="0.28">
+                        <div class="project-title">
+                            <h2>Site de e-commerce</h2>
+                            <p><span class="added">+1750</span><span class="removed">-105</span></p>
+                        </div>
+                        <div class="project-desc">
+                            Un site de e-commerce complet avec un système de paiement intégré et une gestion de stock efficace. En cours de développement, il est conçu pour offrir une expérience utilisateur fluide et sécurisée.
+                        </div>
+                        <div class="project-language">
+                            <div>Java(Spring Boot)</div>
+                            <div>JavaScript(React)</div>
+                            <div>MySQL</div>
+                        </div>
+                        <div class="project-source">
+                            code source    documentation
+                        </div>
+                    </div>
+                    <div class="project-card reveal" data-delay="0.28">
+                        <div class="project-title">
+                            <h2>Application Mobile :Epargne-tracker</h2>
+                            <p><span class="added">+1250</span><span class="removed">-95</span></p>
+                        </div>
+                        <div class="project-desc">
+                           Une application permettant de facilement sur les epargnes/economie sur des projets ou futurs achats.</br>
+                        Un système de gestion des dépenses et des économies.</br>
+                        </div>
+                        <div class="project-language">
+                            <div>React Native</div>
+                            <div>SQLite</div>
+                        </div>
+                        <div class="project-source">
+                            code source    documentation
+                        </div>
+                    </div>
+                    <div class="project-card reveal" data-delay="0.28">
+                        <div class="project-title">
+                            <h2>Application Mobile :Taxi</h2>
+                            <p><span class="added">+780</span><span class="removed">-50</span></p>
+                        </div>
+                        <div class="project-desc">
+                           Une application permettant de facilement commander un taxi en se basant sur la géolocalisation.</br>
+                           Il sera étendu à d'autres services de transport à l'avenir.
+                        </div>
+                        <div class="project-language">
+                            <div>React Native</div>
+                            <div>SQLite</div>
+                        </div>
+                        <div class="project-source">
+                            code source    documentation
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                <div id="contact" class="logId">
+                    <div class="empty-circle"></div>
+                    <div><span>7bd0315</span> <span class="muted"> docs: how to reach me</span></div>
+                </div>
+                <div class="logContent reveal" data-delay="0.2">
+                    <h2>Contact</h2>
+                    <div class="project-card">
+                       <div class="muted"><span class="path">$</span> contact --me</div>
+                       <div class="muted">
+                        &rarr; ouvert aux missions freelance </br>
+                        &rarr; ouvert postes full-stack</br>
+                       </div>
+                       <div class="contact-links">
+                        <span class="sign">&plus;</span> dok...@gmail.com </br>
+                        <span class="sign">&plus;</span> github...@gmail.com </br>
+                        <span class="sign">&plus;</span> linkedin...@gmail.com </br>
+                        </div>
+                </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer>
+            @copyright 2026 - Dokene TRAORE
+        </footer>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
