@@ -432,17 +432,22 @@ footer {
     flex-direction: column;
     align-items: flex-start;
     gap: 8px;
+    padding: 10px 12px;
   }
 
   nav {
     width: 100%;
-    gap: 10px;
+    gap: 8px;
     font-size: 0.95rem;
   }
 
   #content {
     margin-top: 110px;
     padding-left: 0;
+  }
+
+  .card {
+    padding: 16px;
   }
 
   .description {
@@ -463,7 +468,7 @@ footer {
 
   .logContent {
     padding: 20px;
-    margin-left: 4px;
+    margin-left: 0;
   }
 
   .logContent > div {
@@ -471,9 +476,23 @@ footer {
     gap: 30px;
   }
 
+  .logId {
+    gap: 10px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
   .cd {
     width: 100px;
     height: 100px;
+  }
+
+  .desc-content {
+    grid-template-columns: 1fr;
+    height: auto;
+    margin: 5px;
+    padding-bottom: 10px;
+    gap: 10px;
   }
 
   .desc-content > div:first-child {
@@ -481,14 +500,17 @@ footer {
     height: auto;
   }
 
-  .desc-content {
-    height: auto;
-    margin: 5px;
-    padding-bottom: 10px;
+  .desc-content > div:last-child {
+    text-align: left;
+  }
+
+  .skill-zone {
+    display: block;
+    margin-bottom: 8px;
   }
 
   .skill-bar {
-    min-width: 100px;
+    min-width: 0;
     max-width: 100%;
   }
 
@@ -498,31 +520,77 @@ footer {
 
   .project-card {
     min-height: auto;
+    padding: 12px;
+    overflow-x: hidden;
+  }
+
+  .project-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .project-language {
+    flex-wrap: wrap;
+    overflow-x: hidden;
+  }
+
+  .project-language > div {
+    min-width: 0;
+    width: calc(50% - 5px);
+    max-width: 100%;
   }
 }
 
 @media (max-width: 480px) {
+  body {
+    padding: 0 10px;
+  }
+
+  header {
+    padding: 10px 10px;
+    min-height: auto;
+  }
+
   nav {
     font-size: 0.9rem;
-    gap: 8px;
+    gap: 6px;
+  }
+
+  .card {
+    padding: 14px;
   }
 
   .description {
     font-size: 1.2rem;
   }
 
+  .buttonDiv button {
+    padding: 10px 14px;
+  }
+
   .logId {
-    gap: 10px;
+    gap: 8px;
     align-items: flex-start;
   }
 
   .logContent {
-    padding: 16px;
+    padding: 14px;
   }
 
   .project-language > div {
-    min-width: auto;
-    max-width: 100%;
-    font-size:0.9rem;
+    width: 100%;
+    font-size: 0.9rem;
+    padding: 6px 8px;
+  }
+
+  .project-desc,
+  .project-source,
+  .muted,
+  .description,
+  .contact-links,
+  .logContent {
+    overflow-wrap: anywhere;
+    word-break: break-word;
   }
 }
