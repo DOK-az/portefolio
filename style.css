@@ -392,6 +392,65 @@ nav a {
   white-space: nowrap;
 }
 
+.project-status {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+  font-family: var(--mono);
+  font-size: 0.9rem;
+}
+
+.status-label {
+  color: var(--muted-dim);
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: var(--radius);
+  border: 1px solid currentColor;
+  white-space: nowrap;
+}
+
+.status-badge::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.status-progress {
+  color: var(--amber);
+  background: rgba(242, 184, 102, 0.12);
+}
+
+.status-progress::before {
+  animation: status-pulse 1.6s ease-in-out infinite;
+}
+
+.status-done {
+  color: var(--add);
+  background: var(--add-dim);
+}
+
+.status-paused {
+  color: var(--del);
+  background: var(--del-dim);
+}
+
+@keyframes status-pulse {
+  50% { opacity: 0.3; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .status-progress::before { animation: none; }
+}
+
 .project-desc,
 .project-source {
   color: var(--muted-dim);
